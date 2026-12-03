@@ -6,14 +6,14 @@
 <title>Rana's Corner Gallery</title>
 <link rel="icon" href="media/identity/circle-logo/thumbs/circle-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,700..900,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--g:#1F4D2E;--g2:#163a22;--gold:#C9A45C;--gold2:#E6CB8B;--cream:#FBF6EC;--card:#fff;--ink:#2a2a25;--mut:#7a7466;--red:#B3262E;--r:16px}
 *{box-sizing:border-box}html,body{margin:0}body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
 header{background:var(--g);color:var(--cream);position:sticky;top:0;z-index:20;box-shadow:0 2px 18px rgba(0,0,0,.18)}
 .hwrap{max-width:1680px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px}.brand img{width:46px;height:46px;border-radius:50%;background:var(--cream);object-fit:cover}
-.brand h1{font-family:'Cormorant Garamond',serif;font-size:28px;margin:0;font-weight:700;letter-spacing:.3px}.brand h1 span{color:var(--gold2);font-style:italic;font-weight:500}
+.brand h1{font-family:'Fraunces',serif;font-size:30px;margin:0;font-weight:800;font-variation-settings:'SOFT' 100;letter-spacing:.3px}.brand h1 span{color:var(--gold2);font-style:italic;font-weight:500}
 nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
 nav button{background:linear-gradient(180deg,#2c6b41,#1a442a);border:1px solid #3f7d53;color:var(--cream);padding:11px 22px;border-radius:14px;font:600 15px Inter;cursor:pointer;transition:.15s;box-shadow:0 5px 0 #0e2a18,0 8px 16px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);transform:translateY(-2px);text-shadow:0 1px 1px rgba(0,0,0,.35)}
 nav button:hover{filter:brightness(1.1)}
@@ -22,27 +22,29 @@ nav button.on{background:linear-gradient(180deg,#f0d896,#c49a4c);color:#16301f;b
 .gear{background:transparent;border:0;color:var(--gold2);font-size:20px;cursor:pointer;padding:6px}
 main{max-width:1680px;margin:0 auto;padding:26px 22px 80px}
 .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.bar h2{font-family:'Cormorant Garamond',serif;font-size:34px;margin:0;color:var(--g)}
+.bar h2{font-family:'Fraunces',serif;font-size:38px;margin:0;color:var(--g);font-weight:800;font-variation-settings:'SOFT' 100}
+.srow{display:flex;justify-content:center;margin:4px 0 26px}.sbox{display:flex;align-items:center;width:min(760px,100%);background:#fff;border:2px solid #d9cba8;border-radius:999px;box-shadow:0 6px 18px rgba(31,77,46,.12);overflow:hidden;transition:.2s}.sbox:focus-within{border-color:var(--gold);box-shadow:0 8px 24px rgba(201,164,92,.35)}
+.sbox input{flex:1;border:0;outline:0;font:500 17px Inter;padding:16px 24px;background:transparent;min-width:0}.sbox button{border:0;background:linear-gradient(180deg,#f0d896,#c49a4c);width:58px;align-self:stretch;cursor:pointer;display:flex;align-items:center;justify-content:center}.sbox button svg{width:26px;height:26px;fill:#16301f}
 .bar .sp{flex:1}
 input.search{padding:10px 14px;border:1px solid #e3dccb;border-radius:999px;min-width:220px;font:14px Inter;background:#fff}
 .btn{background:var(--g);color:var(--cream);border:0;padding:10px 18px;border-radius:999px;font:600 14px Inter;cursor:pointer;display:inline-flex;gap:8px;align-items:center;text-decoration:none}
-.btn:hover{background:var(--g2)}.btn.gold{background:var(--gold);color:var(--g2)}.btn.ghost{background:transparent;color:var(--g);border:1px solid var(--g)}
+.btn:hover{background:var(--g2)}.btn.gold{background:linear-gradient(180deg,#f0d896,#c49a4c);color:#16301f;border:1px solid #f4e2ae;box-shadow:0 5px 0 #8a6a2c,0 8px 18px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.6);transform:translateY(-2px);transition:.12s}.btn.gold:hover{filter:brightness(1.05);background:linear-gradient(180deg,#f3dda1,#c9a055)}.btn.gold:active{transform:translateY(2px);box-shadow:0 1px 0 #8a6a2c,0 2px 6px rgba(0,0,0,.25)}.btn.ghost{background:transparent;color:var(--g);border:1px solid var(--g)}
 .btn.sm{padding:7px 12px;font-size:13px}.btn[disabled]{opacity:.5;cursor:wait}
-.cat{font-family:'Cormorant Garamond',serif;color:var(--g);font-size:26px;margin:30px 0 12px;display:flex;align-items:center;gap:12px}
+.cat{font-family:'Fraunces',serif;font-weight:800;font-variation-settings:'SOFT' 100;color:var(--g);font-size:27px;margin:30px 0 12px;display:flex;align-items:center;gap:12px}
 .cat:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:26px}
 .card{background:var(--card);border-radius:18px;overflow:hidden;border:1.5px solid #d9cba8;box-shadow:0 2px 0 #e6dbc2,0 10px 26px rgba(31,77,46,.16);cursor:pointer;transition:.2s;position:relative}
 .card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 2px 0 #e6dbc2,0 18px 38px rgba(31,77,46,.26)}
 .card .ph{aspect-ratio:4/5;background:#efe8d8 center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px}
 .card .meta{padding:14px 16px;display:flex;align-items:center;gap:10px}.card .meta>div{flex:1;min-width:0}.card h3{margin:0;font:600 17px Inter;color:var(--ink)}
-.dl{flex:none;width:40px;height:40px;border-radius:50%;background:var(--g);color:var(--cream);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px;box-shadow:0 3px 0 #0e2a18,0 5px 10px rgba(0,0,0,.2);transition:.15s}.dl:hover{background:var(--gold);color:var(--g2)}.dl:active{transform:translateY(2px);box-shadow:0 1px 0 #0e2a18}
+.dl{flex:none;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:10px;cursor:pointer;transition:.15s;text-decoration:none}.dl svg{width:30px;height:30px;fill:#2b2b2b}.dl:hover{background:#f1ece0}.dl:hover svg{fill:#000}
 .card .sub{color:var(--mut);font-size:12.5px;margin-top:3px}
 .badge{position:absolute;top:10px;left:10px;background:rgba(31,77,46,.88);color:var(--cream);font-size:11px;padding:4px 9px;border-radius:999px}
 .badge.local{background:var(--red)}
 .empty{text-align:center;padding:60px 20px;color:var(--mut);border:2px dashed #e1d8c4;border-radius:var(--r);background:#fffdf8}
 .modal{position:fixed;inset:0;background:rgba(20,30,22,.6);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;z-index:50;overflow:auto;padding:30px 14px}
 .modal.on{display:flex}.box{background:var(--cream);border-radius:20px;max-width:1000px;width:100%;padding:26px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
-.box h2{font-family:'Cormorant Garamond',serif;color:var(--g);font-size:34px;margin:0 40px 6px 0}
+.box h2{font-family:'Fraunces',serif;font-weight:800;color:var(--g);font-size:34px;margin:0 40px 6px 0}
 .x{position:absolute;top:14px;right:16px;border:0;background:#fff;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer;color:var(--g)}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:16px 0}
 .photo{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 8px rgba(0,0,0,.06)}
@@ -55,6 +57,8 @@ form label{display:block;font:600 13px Inter;color:var(--g);margin:14px 0 6px}
 form input[type=text],form input[type=password],form textarea,form select{width:100%;padding:11px 13px;border:1px solid #ddd3bf;border-radius:12px;font:14px Inter;background:#fff}
 form textarea{min-height:96px;resize:vertical}.hint{font-size:12px;color:var(--mut);margin-top:4px}
 .drop{border:2px dashed var(--gold);border-radius:14px;padding:18px;text-align:center;background:#fffaf0;color:var(--mut);cursor:pointer}
+.cur{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin-top:8px}.cur div{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1;background:#eee}.cur img{width:100%;height:100%;object-fit:cover}.cur div.del{opacity:.3}.cur button{position:absolute;top:5px;right:5px;width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#d32f2f;color:#fff;font:700 14px Inter;cursor:pointer;line-height:1;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.drop.over{background:#fbefd2;border-color:var(--g)}
 .prev{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.prev img{width:70px;height:70px;object-fit:cover;border-radius:8px}
 .prev span{font-size:12px;background:#fff;border-radius:8px;padding:6px 8px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--g);color:var(--cream);padding:12px 20px;border-radius:999px;z-index:90;display:none;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:14px;max-width:90vw}
@@ -63,7 +67,8 @@ form textarea{min-height:96px;resize:vertical}.hint{font-size:12px;color:var(--m
 .pdf{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 14px;margin-top:8px}
 .pdf b{flex:1;font-weight:500;font-size:14px;word-break:break-all}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:20px}
-@media(max-width:640px){.brand h1{font-size:22px}nav{margin-left:0;width:100%}nav button{flex:1;padding:8px 6px;font-size:13px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(max-width:640px){.hwrap{padding:10px 12px;gap:10px}.brand h1{font-size:21px}.brand img{width:36px;height:36px}nav{margin-left:0;width:100%}nav button{flex:1;padding:9px 4px;font-size:13px}main{padding:16px 10px 60px}.bar h2{font-size:26px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card{border-radius:14px}.card .meta{padding:8px 8px 8px 10px;gap:4px}.card h3{font-size:13.5px}.card .sub{font-size:11px}.dl{width:30px;height:30px}.dl svg{width:24px;height:24px}.badge{font-size:10px;padding:3px 7px;top:7px;left:7px}.cat{font-size:21px;margin:18px 0 10px}.sbox input{font-size:15px;padding:13px 16px}.sbox button{width:50px}.box{padding:18px 14px}.photos{grid-template-columns:repeat(2,1fr);gap:8px}.btn.gold{padding:9px 14px}}
 </style>
 </head>
 <body>
@@ -112,6 +117,7 @@ async function load(){
   if(local){ for(const k of ['products','videos','identity']) for(const it of (local[k]||[])){ const ex=base[k].find(x=>x.id===it.id); if(!ex){ base[k].push(it); continue }
       if(k==='products') ex._localAdds=it;
       else if(k==='identity'){ for(const f of (it.files||[])) if(!ex.files.some(g=>g.path===f.path)) ex.files.push(f) } } }
+  if(local&&local.hidden&&local.hidden.length) for(const p of base.products) p.images=(p.images||[]).filter(i=>!local.hidden.includes(i.full));
   DATA=base; render();
 }
 
@@ -148,16 +154,27 @@ async function persist(kind, item, msg){
 }
 
 /* ---------- rendering ---------- */
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));Q='';render()});
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));Q='';$('#main').innerHTML='';render()});
 function notice(){ return '' }
+const ICON_SEARCH='<svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>';
+const ICON_DL='<svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>';
+function hydrateBg(root){root.querySelectorAll('[data-bg]').forEach(async e=>{const u=await src(e.dataset.bg);if(u)e.style.backgroundImage=`url("${u}")`})}
+function renderGrid(){const G=document.getElementById('pgrid');if(!G)return;
+  const list=DATA.products.filter(p=>!Q||p.name.toLowerCase().includes(Q)||(p.category||'').toLowerCase().includes(Q));
+  const cats=[...new Set(list.map(p=>p.category||'New'))];
+  G.innerHTML=list.length?cats.map(c=>`<div class="cat">${esc(c)}</div><div class="grid">${list.filter(p=>(p.category||'New')===c).map(cardP).join('')}</div>`).join(''):'<div class="empty">No products match your search.</div>';
+  hydrateBg(G)}
 async function render(){
   const M=$('#main'); if(!DATA){M.innerHTML='<div class="empty">Loading…</div>';return}
   if(TAB==='products'){
-    const list=DATA.products.filter(p=>!Q||p.name.toLowerCase().includes(Q));
-    const cats=[...new Set(list.map(p=>p.category||'New'))];
-    M.innerHTML=notice()+`<div class="bar"><h2>Product Photos</h2><span class="sp"></span><input class="search" placeholder="Search products…" value="${esc(Q)}" oninput="Q=this.value.toLowerCase();render();this.focus()"><button class="btn gold" onclick="formProduct()">＋ Add product</button></div>`+
-      (list.length?cats.map(c=>`<div class="cat">${esc(c)}</div><div class="grid">${list.filter(p=>(p.category||'New')===c).map(cardP).join('')}</div>`).join(''):'<div class="empty">No products yet.</div>');
-  } else if(TAB==='videos'){
+    if(!document.getElementById('psearch')){
+      M.innerHTML=`<div class="bar"><h2>Product Photos</h2><span class="sp"></span><button class="btn gold" onclick="formProduct()">＋ Add product</button></div>
+      <div class="srow"><form class="sbox" onsubmit="event.preventDefault();Q=document.getElementById('psearch').value.trim().toLowerCase();renderGrid()"><input id="psearch" type="search" placeholder="Search products… e.g. baklava, hummus" autocomplete="off" oninput="Q=this.value.trim().toLowerCase();renderGrid()"><button title="Search" aria-label="Search">${ICON_SEARCH}</button></form></div><div id="pgrid"></div>`;
+      document.getElementById('psearch').value=Q;
+    }
+    renderGrid(); return;
+  }
+  if(TAB==='videos'){
     M.innerHTML=notice()+`<div class="bar"><h2>Videos</h2><span class="sp"></span><button class="btn gold" onclick="formVideo()">＋ Add video</button></div>`+
       (DATA.videos.length?`<div class="grid">${DATA.videos.map(cardV).join('')}</div>`:'<div class="empty">No videos yet. Use “Add video” to upload product or preparation videos.</div>');
   } else {
@@ -165,16 +182,16 @@ async function render(){
     M.innerHTML=notice()+`<div class="bar"><h2>Logos &amp; Identity</h2><span class="sp"></span><button class="btn gold" onclick="formIdentity()">＋ Add item</button></div>`+
       (DATA.identity.length?kinds.map(k=>`<div class="cat">${esc(k==='Print'?'Print Files & Stickers':k==='Logo'?'Logos':k)}</div><div class="grid">${DATA.identity.filter(x=>(x.kind||'Other')===k).map(cardI).join('')}</div>`).join(''):'<div class="empty">Nothing here yet.</div>');
   }
-  document.querySelectorAll('[data-dl]').forEach(async e=>{if(e.dataset.dl.startsWith('local:'))e.href=await src(e.dataset.dl)});
   document.querySelectorAll('[data-bg]').forEach(async e=>{const u=await src(e.dataset.bg);if(u)e.style.backgroundImage=`url("${u}")`});
 }
-function dlBtn(path,name){return `<a class="dl" title="Download full quality" data-dl="${esc(path)}" download="${esc(name||dlName(path))}" href="${path.startsWith('local:')?'#':esc(path)}" onclick="event.stopPropagation()">⬇</a>`}
+function dlBtn(open){return `<span class="dl" role="button" title="Download" onclick="event.stopPropagation();${open}">${ICON_DL}</span>`}
+function dlLink(path,name){return `<a class="dl" title="Download full quality" data-href="${esc(path)}" download="${esc(name||dlName(path))}">${ICON_DL}</a>`}
 const allImgs = p => [...(p.images||[]), ...((p._localAdds&&p._localAdds.images)||[])];
-function cardP(p){const im=allImgs(p)[0];const n=allImgs(p).length;return `<div class="card" onclick="openProduct('${p.id}')">${p.local?'<span class="badge local">This device only</span>':n>1?`<span class="badge">${n} photos</span>`:''}<div class="ph" ${im?`data-bg="${esc(im.thumb)}"`:''}>${im?'':'No photo yet'}</div><div class="meta"><div><h3>${esc(p.name)}</h3><div class="sub">${esc(p.category||'')}</div></div>${im?dlBtn(im.full):''}</div></div>`}
-function cardV(v){return `<div class="card" onclick="openVideo('${v.id}')">${v.local?'<span class="badge local">This device only</span>':''}<div class="ph" style="background:#163a22;color:#E6CB8B;font-size:40px">▶</div><div class="meta"><div><h3>${esc(v.name)}</h3><div class="sub">${fmt(v.file?.bytes)}</div></div>${dlBtn(v.file.path,v.file.name)}</div></div>`}
-function cardI(x){return `<div class="card" onclick="openIdentity('${x.id}')">${x.local?'<span class="badge local">This device only</span>':(x.files&&x.files.length)?`<span class="badge">${x.files.length} file${x.files.length>1?'s':''}</span>`:''}<div class="ph" style="aspect-ratio:1;background-size:contain;background-color:#fff" ${x.cover?`data-bg="${esc(x.cover.thumb)}"`:''}>${x.cover?'':'No preview'}</div><div class="meta"><div><h3>${esc(x.name)}</h3></div>${x.cover&&x.cover.full?dlBtn(x.cover.full):(x.files&&x.files[0])?dlBtn(x.files[0].path,x.files[0].name):''}</div></div>`}
+function cardP(p){const im=allImgs(p)[0];const n=allImgs(p).length;return `<div class="card" onclick="openProduct('${p.id}')">${p.local?'<span class="badge local">This device only</span>':n>1?`<span class="badge">${n} photos</span>`:''}<div class="ph" ${im?`data-bg="${esc(im.thumb)}"`:''}>${im?'':'No photo yet'}</div><div class="meta"><div><h3>${esc(p.name)}</h3><div class="sub">${esc(p.category||'')}</div></div>${dlBtn(`openProduct('${p.id}')`)}</div></div>`}
+function cardV(v){return `<div class="card" onclick="openVideo('${v.id}')">${v.local?'<span class="badge local">This device only</span>':''}<div class="ph" style="background:#163a22;color:#E6CB8B;font-size:40px">▶</div><div class="meta"><div><h3>${esc(v.name)}</h3><div class="sub">${fmt(v.file?.bytes)}</div></div>${dlBtn(`openVideo('${v.id}')`)}</div></div>`}
+function cardI(x){return `<div class="card" onclick="openIdentity('${x.id}')">${x.local?'<span class="badge local">This device only</span>':(x.files&&x.files.length)?`<span class="badge">${x.files.length} file${x.files.length>1?'s':''}</span>`:''}<div class="ph" style="aspect-ratio:1;background-size:contain;background-color:#fff" ${x.cover?`data-bg="${esc(x.cover.thumb)}"`:''}>${x.cover?'':'No preview'}</div><div class="meta"><div><h3>${esc(x.name)}</h3></div>${dlBtn(`openIdentity('${x.id}')`)}</div></div>`}
 
-function modal(h){$('#mb').innerHTML='<button class="x" onclick="closeM()">×</button>'+h;$('#m').classList.add('on');document.body.style.overflow='hidden'}
+function modal(h){PEND={};DELS=new Set();$('#mb').innerHTML='<button class="x" onclick="closeM()">×</button>'+h;$('#m').classList.add('on');document.body.style.overflow='hidden'}
 function closeM(){$('#m').classList.remove('on');document.body.style.overflow=''}
 $('#m').onclick=e=>{if(e.target.id==='m')closeM()};
 async function hydrate(){ for(const e of document.querySelectorAll('#mb [data-src]')) e.src=await src(e.dataset.src); for(const e of document.querySelectorAll('#mb [data-href]')) e.href=await src(e.dataset.href) }
@@ -183,27 +200,33 @@ const dlName = p => (p||'').split('/').pop().replace(/^local:/,'');
 
 function openProduct(id){const p=DATA.products.find(x=>x.id===id);const ims=allImgs(p);
   modal(`<h2>${esc(p.name)}</h2><div class="hint">${esc(p.category||'')} · ${ims.length} photo${ims.length===1?'':'s'}</div>
-  <div class="photos">${ims.map(i=>`<div class="photo"><img data-src="${esc(i.thumb)}" loading="lazy" onclick="openFull('${esc(i.full)}')"><div class="row"><span>${fmt(i.bytes)}${i.w?'':''}</span><a class="btn sm" data-href="${esc(i.full)}" download="${esc(dlName(i.full))}">⬇ Download</a></div></div>`).join('')||'<div class="empty">No photos yet.</div>'}</div>
+  <div class="photos">${ims.map(i=>`<div class="photo"><img data-src="${esc(i.thumb)}" loading="lazy" onclick="openFull('${esc(i.full)}')"><div class="row"><span>${fmt(i.bytes)}${i.w?'':''}</span>${dlLink(i.full,dlName(i.full))}</div></div>`).join('')||'<div class="empty">No photos yet.</div>'}</div>
   ${p.ingredients?`<div class="sec"><h4>Ingredients</h4>${esc(p.ingredients)}</div>`:''}${p.steps?`<div class="sec"><h4>Preparation steps</h4>${esc(p.steps)}</div>`:''}
   <div class="acts"><button class="btn" onclick="formProduct('${p.id}')">✎ Edit details / add photos</button></div>`);hydrate()}
 async function openFull(path){$('#lbi').src=await src(path);$('#lb').style.display='flex'}
 function openVideo(id){const v=DATA.videos.find(x=>x.id===id);
-  modal(`<h2>${esc(v.name)}</h2><div class="photo" style="margin-top:14px"><video controls playsinline data-src="${esc(v.file.path)}"></video><div class="row"><span>${fmt(v.file.bytes)}</span><a class="btn sm" data-href="${esc(v.file.path)}" download="${esc(dlName(v.file.path))}">⬇ Download</a></div></div>`);hydrate()}
+  modal(`<h2>${esc(v.name)}</h2><div class="photo" style="margin-top:14px"><video controls playsinline data-src="${esc(v.file.path)}"></video><div class="row"><span>${fmt(v.file.bytes)}</span>${dlLink(v.file.path,dlName(v.file.path))}</div></div>`);hydrate()}
 function openIdentity(id){const x=DATA.identity.find(i=>i.id===id);
   modal(`<h2>${esc(x.name)}</h2><div class="hint">${esc(x.kind||'')}</div>
-  ${x.cover?`<div class="photo" style="margin-top:14px"><img data-src="${esc(x.cover.thumb)}" onclick="openFull('${esc(x.cover.full||x.cover.thumb)}')" style="max-height:60vh;object-fit:contain">${x.cover.full?`<div class="row"><span>${fmt(x.cover.bytes)}</span><a class="btn sm" data-href="${esc(x.cover.full)}" download="${esc(dlName(x.cover.full))}">⬇ Download image</a></div>`:''}</div>`:''}
-  ${(x.files||[]).map(f=>`<div class="pdf">📄 <b>${esc(f.name)}</b><span class="hint">${fmt(f.bytes)}</span><a class="btn sm" data-href="${esc(f.path)}" download="${esc(f.name)}">⬇ Download</a></div>`).join('')}
+  ${x.cover?`<div class="photo" style="margin-top:14px"><img data-src="${esc(x.cover.thumb)}" onclick="openFull('${esc(x.cover.full||x.cover.thumb)}')" style="max-height:60vh;object-fit:contain">${x.cover.full?`<div class="row"><span>${fmt(x.cover.bytes)}</span>${dlLink(x.cover.full,dlName(x.cover.full))}</div>`:''}</div>`:''}
+  ${(x.files||[]).map(f=>`<div class="pdf">📄 <b>${esc(f.name)}</b><span class="hint">${fmt(f.bytes)}</span>${dlLink(f.path,f.name)}</div>`).join('')}
   <div class="acts"><button class="btn ghost" onclick="formIdentity('${x.id}')">＋ Attach more files</button></div>`);hydrate()}
 
 /* ---------- forms ---------- */
-function fileField(id,accept,multi,label){return `<label>${label}</label><div class="drop" onclick="document.getElementById('${id}').click()">Click to choose ${multi?'files':'a file'} — full quality is kept<input id="${id}" type="file" ${accept?`accept="${accept}"`:''} ${multi?'multiple':''} hidden onchange="showPrev(this)"></div><div class="prev" id="${id}p"></div>`}
-function showPrev(inp){const p=document.getElementById(inp.id+'p');p.innerHTML='';[...inp.files].forEach(f=>{if(f.type.startsWith('image/')){const i=document.createElement('img');i.src=URL.createObjectURL(f);p.appendChild(i)}else{const s=document.createElement('span');s.textContent=f.name+' · '+fmt(f.size);p.appendChild(s)}})}
+let PEND={},DELS=new Set();
+function fileField(id,accept,multi,label){return `<label>${label}</label><div class="drop" onclick="document.getElementById('${id}').click()" ondragover="event.preventDefault();this.classList.add('over')" ondragleave="this.classList.remove('over')" ondrop="event.preventDefault();this.classList.remove('over');addFiles('${id}',event.dataTransfer.files,${multi})">⤓ Drag &amp; drop ${multi?'files':'a file'} here, or click to choose — full quality is kept<input id="${id}" type="file" ${accept?`accept="${accept}"`:''} ${multi?'multiple':''} hidden onchange="addFiles('${id}',this.files,${multi});this.value=''"></div><div class="prev" id="${id}p"></div>`}
+function addFiles(id,files,multi){const a=[...files];PEND[id]=multi?(PEND[id]||[]).concat(a):a.slice(0,1);renderPrev(id)}
+function renderPrev(id){const p=document.getElementById(id+'p');p.innerHTML='';(PEND[id]||[]).forEach((f,k)=>{const d=document.createElement('div');d.style.cssText='position:relative';if(f.type.startsWith('image/')){const i=document.createElement('img');i.src=URL.createObjectURL(f);d.appendChild(i)}else{const s=document.createElement('span');s.textContent=f.name+' · '+fmt(f.size);d.appendChild(s)}const x=document.createElement('button');x.type='button';x.textContent='×';x.title='Remove';x.style.cssText='position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;border:2px solid #fff;background:#d32f2f;color:#fff;font:700 12px Inter;cursor:pointer';x.onclick=()=>{PEND[id].splice(k,1);renderPrev(id)};d.appendChild(x);p.appendChild(d)})}
+const getF=id=>PEND[id]||[];
+function togDel(btn,path){if(DELS.has(path)){DELS.delete(path);btn.parentNode.classList.remove('del');btn.textContent='×'}else{DELS.add(path);btn.parentNode.classList.add('del');btn.textContent='↺'}}
+async function ghDelete(path){const c=gh();const sha=await ghSha(path);if(!sha)return;await ghReq(encodeURI(path),{method:'DELETE',body:JSON.stringify({message:'Remove '+path,sha,branch:c.branch||'main'})})}
 function formProduct(id){const p=id?DATA.products.find(x=>x.id===id):null;const cats=[...new Set(DATA.products.map(x=>x.category).filter(Boolean))];
   modal(`<h2>${p?'Edit '+esc(p.name):'Add a product'}</h2><div class="hint">Only the name is required. Photos, ingredients and steps are optional.</div>${gh()?'':'<div class="notice" style="margin-top:10px">This browser isn\'t connected to the gallery\'s storage, so this will be saved on this device only.</div>'}
   <form onsubmit="saveProduct(event,'${p?p.id:''}')">
    <label>Product name *</label><input type="text" id="fName" required value="${esc(p?.name||'')}">
    <label>Section</label><select id="fCat">${cats.map(c=>`<option ${c===(p?.category||'')?'selected':''}>${esc(c)}</option>`).join('')}<option value="__new">＋ New section…</option></select>
    <input type="text" id="fCatNew" placeholder="New section name" style="display:none;margin-top:8px">
+   ${p&&allImgs(p).length?`<label>Current photos <span class="hint" style="font-weight:400">— tap the red × to remove a photo</span></label><div class="cur">${allImgs(p).map(i=>`<div><img data-src="${esc(i.thumb)}"><button type="button" title="Remove photo" onclick="togDel(this,'${esc(i.full)}')">×</button></div>`).join('')}</div>`:''}
    ${fileField('fImgs','image/*',true,p?'Add more photos':'Photos')}
    <label>Ingredients</label><textarea id="fIng" placeholder="One per line">${esc(p?.ingredients||'')}</textarea>
    <label>Preparation steps</label><textarea id="fSteps" placeholder="Step by step">${esc(p?.steps||'')}</textarea>
@@ -211,14 +234,19 @@ function formProduct(id){const p=id?DATA.products.find(x=>x.id===id):null;const 
   </form>`);
   $('#fCat').onchange=e=>{$('#fCatNew').style.display=e.target.value==='__new'?'block':'none'};
   if(!cats.length){$('#fCatNew').style.display='block'}
+  hydrate();
 }
 async function busy(b,t){const e=$('#fGo');if(e){e.disabled=b;if(t)e.textContent=t}}
 async function saveProduct(ev,id){ev.preventDefault();const name=$('#fName').value.trim();if(!name)return;
   let cat=$('#fCat').value;if(cat==='__new'||!cat)cat=$('#fCatNew').value.trim()||'New';
-  const files=[...$('#fImgs').files];
+  const files=getF('fImgs');
   try{ busy(true,'Saving…');
     let p=id?DATA.products.find(x=>x.id===id):null;
     if(!p){ let sid=slug(name); while(DATA.products.some(x=>x.id===sid)) sid+='-2'; p={id:sid,name,category:cat,ingredients:'',steps:'',images:[]}; if(!gh())p.local=true; DATA.products.push(p) }
+    if(DELS.size){ const gone=[...(p.images||[]),...((p._localAdds&&p._localAdds.images)||[])].filter(i=>DELS.has(i.full));
+      p.images=(p.images||[]).filter(i=>!DELS.has(i.full)); if(p._localAdds) p._localAdds.images=p._localAdds.images.filter(i=>!DELS.has(i.full));
+      if(gh()){ for(const g of gone){ busy(true,'Removing photo…'); try{await ghDelete(g.full); if(g.thumb!==g.full) await ghDelete(g.thumb)}catch(e){} } }
+      else if(!p.local){ const loc=(await IDB.get('kv','local'))||{products:[],videos:[],identity:[]}; loc.hidden=(loc.hidden||[]).concat(gone.map(g=>g.full)); await IDB.put('kv','local',loc) } }
     p.name=name;p.category=cat;p.ingredients=$('#fIng').value.trim();p.steps=$('#fSteps').value.trim();
     for(let i=0;i<files.length;i++){ busy(true,`Uploading photo ${i+1}/${files.length}…`); const rec=await storeFile(files[i],'products/'+p.id,true);
       if(!gh() && !p.local){ p._localAdds=p._localAdds||{id:p.id,images:[]}; p._localAdds.images.push(rec) } else p.images.push(rec) }
@@ -229,7 +257,7 @@ async function saveProduct(ev,id){ev.preventDefault();const name=$('#fName').val
   }catch(e){ busy(false,'Try again'); alert(e.message) }
 }
 function formVideo(){modal(`<h2>Add a video</h2><form onsubmit="saveVideo(event)"><label>Video title *</label><input type="text" id="vName" required>${fileField('vFile','video/*',false,'Video file *')}<div class="hint">GitHub accepts files up to about 95 MB. For longer videos, export a smaller copy first.</div><div class="acts"><button class="btn gold" id="fGo">＋ Add video</button><button type="button" class="btn ghost" onclick="closeM()">Cancel</button></div></form>`)}
-async function saveVideo(ev){ev.preventDefault();const name=$('#vName').value.trim();const f=$('#vFile').files[0];if(!name||!f)return alert('Please add a title and a video file.');
+async function saveVideo(ev){ev.preventDefault();const name=$('#vName').value.trim();const f=getF('vFile')[0];if(!name||!f)return alert('Please add a title and a video file.');
   if(gh()&&f.size>95e6)return alert('This file is '+fmt(f.size)+' — GitHub only accepts files under ~95 MB.');
   try{busy(true,'Uploading video…');const rec=await storeFile(f,'videos',false);let sid=slug(name);while(DATA.videos.some(x=>x.id===sid))sid+='-2';
     const v={id:sid,name,file:{path:rec.full,bytes:f.size,name:f.name}};if(!gh())v.local=true;DATA.videos.push(v);await persist('videos',v,'Add video '+name);closeM();render();toast('Video added ✓')}catch(e){busy(false,'Try again');alert(e.message)}}
@@ -241,8 +269,8 @@ function formIdentity(id){const x=id?DATA.identity.find(i=>i.id===id):null;const
 async function saveIdentity(ev,id){ev.preventDefault();
   try{busy(true,'Uploading…');let x=id?DATA.identity.find(i=>i.id===id):null;
     if(!x){const name=$('#iName').value.trim();if(!name)return;let sid=slug(name);while(DATA.identity.some(i=>i.id===sid))sid+='-2';x={id:sid,name,kind:$('#iKind').value,cover:null,files:[]};if(!gh())x.local=true;
-      const cf=$('#iCover').files[0];if(cf){const r=await storeFile(cf,'identity/'+sid,true);x.cover={full:r.full,thumb:r.thumb,w:r.w,h:r.h,bytes:r.bytes}}DATA.identity.push(x)}
-    for(const f of $('#iFiles').files){const r=await storeFile(f,'identity/'+x.id,false);x.files.push({name:f.name,path:r.full,bytes:f.size})}
+      const cf=getF('iCover')[0];if(cf){const r=await storeFile(cf,'identity/'+sid,true);x.cover={full:r.full,thumb:r.thumb,w:r.w,h:r.h,bytes:r.bytes}}DATA.identity.push(x)}
+    for(const f of getF('iFiles')){const r=await storeFile(f,'identity/'+x.id,false);x.files.push({name:f.name,path:r.full,bytes:f.size})}
     await persist('identity',x,'Update identity '+x.name);closeM();render();toast('Saved ✓')}catch(e){busy(false,'Try again');alert(e.message)}}
 
 /* ---------- settings ---------- */
@@ -256,6 +284,8 @@ function openSettings(){const c=cfg()||{};modal(`<h2>Settings</h2><div class="hi
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#lb').style.display='none';closeM()}});
 if(location.hash==='#settings')setTimeout(openSettings,600);
 window.addEventListener('hashchange',()=>{if(location.hash==='#settings')openSettings()});
+let AC=null;function tick(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type='triangle';o.frequency.setValueAtTime(1800,t);o.frequency.exponentialRampToValueAtTime(600,t+.04);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.06);o.connect(g).connect(AC.destination);o.start(t);o.stop(t+.07)}catch(e){}}
+document.addEventListener('pointerdown',e=>{if(e.target.closest('button,.btn,.dl,nav button'))tick()},true);
 load();
 </script>
 </body>
