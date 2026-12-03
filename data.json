@@ -22,7 +22,9 @@
      "h": 599,
      "bytes": 783518
     }
-   ]
+   ],
+   "added": 1795466014811,
+   "description": ""
   },
   {
    "id": "hummus",
@@ -59,7 +61,9 @@
      "h": 599,
      "bytes": 808661
     }
-   ]
+   ],
+   "added": 1795465954811,
+   "description": ""
   },
   {
    "id": "baba-ghanoush",
@@ -89,7 +93,9 @@
      "h": 599,
      "bytes": 917452
     }
-   ]
+   ],
+   "added": 1795465894811,
+   "description": ""
   },
   {
    "id": "tabbouleh",
@@ -105,7 +111,9 @@
      "h": 599,
      "bytes": 821386
     }
-   ]
+   ],
+   "added": 1795465834811,
+   "description": ""
   },
   {
    "id": "stuffed-grape-leaves",
@@ -128,7 +136,9 @@
      "h": 599,
      "bytes": 957776
     }
-   ]
+   ],
+   "added": 1795465774811,
+   "description": ""
   },
   {
    "id": "za-atar-manakish",
@@ -158,7 +168,9 @@
      "h": 900,
      "bytes": 1113913
     }
-   ]
+   ],
+   "added": 1795465714811,
+   "description": ""
   },
   {
    "id": "potato-pies",
@@ -181,7 +193,9 @@
      "h": 599,
      "bytes": 668975
     }
-   ]
+   ],
+   "added": 1795465654811,
+   "description": ""
   },
   {
    "id": "chicken-cornmeal-pies",
@@ -197,7 +211,9 @@
      "h": 599,
      "bytes": 847544
     }
-   ]
+   ],
+   "added": 1795465594811,
+   "description": ""
   },
   {
    "id": "musakhan-rolls",
@@ -227,7 +243,9 @@
      "h": 900,
      "bytes": 595103
     }
-   ]
+   ],
+   "added": 1795465534811,
+   "description": ""
   },
   {
    "id": "cheese-boat-pies",
@@ -243,7 +261,9 @@
      "h": 599,
      "bytes": 822219
     }
-   ]
+   ],
+   "added": 1795465474811,
+   "description": ""
   },
   {
    "id": "pistachio-baklava",
@@ -273,7 +293,9 @@
      "h": 900,
      "bytes": 283541
     }
-   ]
+   ],
+   "added": 1795465414811,
+   "description": ""
   },
   {
    "id": "walnut-baklava",
@@ -310,7 +332,9 @@
      "h": 900,
      "bytes": 270337
     }
-   ]
+   ],
+   "added": 1795465354811,
+   "description": ""
   },
   {
    "id": "assorted-baklava-platter",
@@ -347,7 +371,9 @@
      "h": 599,
      "bytes": 726141
     }
-   ]
+   ],
+   "added": 1795465294811,
+   "description": ""
   },
   {
    "id": "pistachio-baklava-rolls",
@@ -384,7 +410,9 @@
      "h": 599,
      "bytes": 467560
     }
-   ]
+   ],
+   "added": 1795465234811,
+   "description": ""
   },
   {
    "id": "bird-s-nest-baklava",
@@ -400,7 +428,9 @@
      "h": 599,
      "bytes": 451630
     }
-   ]
+   ],
+   "added": 1795465174811,
+   "description": ""
   },
   {
    "id": "kunafah",
@@ -430,7 +460,9 @@
      "h": 599,
      "bytes": 466470
     }
-   ]
+   ],
+   "added": 1795465114811,
+   "description": ""
   },
   {
    "id": "halawet-el-jibn",
@@ -460,7 +492,9 @@
      "h": 900,
      "bytes": 447928
     }
-   ]
+   ],
+   "added": 1795465054811,
+   "description": ""
   },
   {
    "id": "dahdah-coffee-cake",
@@ -497,7 +531,9 @@
      "h": 900,
      "bytes": 235657
     }
-   ]
+   ],
+   "added": 1795464994811,
+   "description": ""
   },
   {
    "id": "sesame-cookies-barazek",
@@ -534,7 +570,9 @@
      "h": 900,
      "bytes": 1543343
     }
-   ]
+   ],
+   "added": 1795464934811,
+   "description": ""
   },
   {
    "id": "jam-butter-cookies",
@@ -564,7 +602,9 @@
      "h": 900,
      "bytes": 523996
     }
-   ]
+   ],
+   "added": 1795464874811,
+   "description": ""
   },
   {
    "id": "chocolate-dipped-butter-cookies",
@@ -587,7 +627,9 @@
      "h": 599,
      "bytes": 436061
     }
-   ]
+   ],
+   "added": 1795464814811,
+   "description": ""
   },
   {
    "id": "rice-pudding",
@@ -617,7 +659,9 @@
      "h": 599,
      "bytes": 467618
     }
-   ]
+   ],
+   "added": 1795464754811,
+   "description": ""
   },
   {
    "id": "custom-celebration-cake",
@@ -647,7 +691,9 @@
      "h": 599,
      "bytes": 294754
     }
-   ]
+   ],
+   "added": 1795464694811,
+   "description": ""
   },
   {
    "id": "sage-tea",
@@ -684,14 +730,16 @@
      "h": 900,
      "bytes": 313844
     }
-   ]
+   ],
+   "added": 1795464634811,
+   "description": ""
   }
  ],
  "videos": [],
  "identity": [
   {
    "id": "main-logo-transparent-high-res",
-   "name": "Main Logo (Transparent, High-Res)",
+   "name": "Normal Logo (High Resolution)",
    "kind": "Logo",
    "cover": {
     "full": "media/identity/main-logo-transparent-high-res/logo-removed-bg-upscayl-2x-high-fidelity-4x.png",
@@ -700,20 +748,8 @@
     "h": 600,
     "bytes": 11832481
    },
-   "files": []
-  },
-  {
-   "id": "logo-alternate",
-   "name": "Logo — Alternate",
-   "kind": "Logo",
-   "cover": {
-    "full": "media/identity/logo-alternate/logo-2.png",
-    "thumb": "media/identity/logo-alternate/thumbs/logo-2.jpg",
-    "w": 900,
-    "h": 601,
-    "bytes": 1656893
-   },
-   "files": []
+   "files": [],
+   "added": 1796329654811
   },
   {
    "id": "circle-logo",
@@ -726,64 +762,13 @@
     "h": 900,
     "bytes": 1620824
    },
-   "files": []
-  },
-  {
-   "id": "logo-small-version",
-   "name": "Logo — Small Version",
-   "kind": "Logo",
-   "cover": {
-    "full": "media/identity/logo-small-version/small-version.png",
-    "thumb": "media/identity/logo-small-version/thumbs/small-version.jpg",
-    "w": 900,
-    "h": 600,
-    "bytes": 607924
-   },
-   "files": []
-  },
-  {
-   "id": "brand-color-palette",
-   "name": "Brand Color Palette",
-   "kind": "Identity",
-   "cover": {
-    "full": "media/identity/brand-color-palette/identity-palette.png",
-    "thumb": "media/identity/brand-color-palette/thumbs/identity-palette.jpg",
-    "w": 900,
-    "h": 341,
-    "bytes": 2528232
-   },
-   "files": []
-  },
-  {
-   "id": "brand-patterns",
-   "name": "Brand Patterns",
-   "kind": "Identity",
-   "cover": {
-    "full": "media/identity/brand-patterns/patterns.png",
-    "thumb": "media/identity/brand-patterns/thumbs/patterns.jpg",
-    "w": 788,
-    "h": 334,
-    "bytes": 506223
-   },
-   "files": []
-  },
-  {
-   "id": "facebook-cover",
-   "name": "Facebook Cover",
-   "kind": "Identity",
-   "cover": {
-    "full": "media/identity/facebook-cover/facebook-cover.png",
-    "thumb": "media/identity/facebook-cover/thumbs/facebook-cover.jpg",
-    "w": 900,
-    "h": 342,
-    "bytes": 2892901
-   },
-   "files": []
+   "files": [],
+   "added": 1796329714811
   },
   {
    "id": "embroidery-apron",
-   "name": "Embroidery — Apron",
-   "kind": "Print",
+   "name": "Apron Embroidery Logo",
+   "kind": "Embroidery",
    "cover": {
     "full": "media/identity/embroidery-apron/ranascorner-embroidery-apron.png",
     "thumb": "media/identity/embroidery-apron/thumbs/ranascorner-embroidery-apron.jpg",
@@ -791,12 +776,13 @@
     "h": 480,
     "bytes": 323245
    },
-   "files": []
+   "files": [],
+   "added": 1796329594811
   },
   {
    "id": "embroidery-cap",
-   "name": "Embroidery — Cap",
-   "kind": "Print",
+   "name": "Cap Embroidery Logo",
+   "kind": "Embroidery",
    "cover": {
     "full": "media/identity/embroidery-cap/ranascorner-embroidery-cap.png",
     "thumb": "media/identity/embroidery-cap/thumbs/ranascorner-embroidery-cap.jpg",
@@ -804,30 +790,19 @@
     "h": 404,
     "bytes": 268090
    },
-   "files": []
-  },
-  {
-   "id": "beacons-qr-code",
-   "name": "Beacons QR Code",
-   "kind": "Identity",
-   "cover": {
-    "full": "media/identity/beacons-qr-code/beacons-qr-code.png",
-    "thumb": "media/identity/beacons-qr-code/thumbs/beacons-qr-code.jpg",
-    "w": 900,
-    "h": 900,
-    "bytes": 183375
-   },
-   "files": []
+   "files": [],
+   "added": 1796329534811
   },
   {
    "id": "product-labels-circle",
-   "name": "Product Labels — Circle",
-   "kind": "Print",
+   "name": "Circle Product Labels",
+   "kind": "Labels & Stickers",
    "cover": {
     "full": null,
     "thumb": "media/identity/product-labels-circle/thumbs/ranas-corner-circle-labels.jpg",
     "w": 720,
-    "h": 900
+    "h": 900,
+    "fromPdf": true
    },
    "files": [
     {
@@ -835,17 +810,19 @@
      "path": "media/identity/product-labels-circle/ranas-corner-circle-labels.pdf",
      "bytes": 4503820
     }
-   ]
+   ],
+   "added": 1796329834811
   },
   {
    "id": "product-labels-rectangle",
-   "name": "Product Labels — Rectangle",
-   "kind": "Print",
+   "name": "Rectangle Product Labels",
+   "kind": "Labels & Stickers",
    "cover": {
     "full": null,
     "thumb": "media/identity/product-labels-rectangle/thumbs/ranas-corner-rectangle-labels.jpg",
-    "w": 83,
-    "h": 46
+    "w": 900,
+    "h": 501,
+    "fromPdf": true
    },
    "files": [
     {
@@ -853,7 +830,81 @@
      "path": "media/identity/product-labels-rectangle/ranas-corner-rectangle-labels.pdf",
      "bytes": 4857931
     }
-   ]
+   ],
+   "added": 1796329774811
+  },
+  {
+   "id": "table-cover-final",
+   "name": "Market Table Cover — Final (132×90 in)",
+   "kind": "Table & Display",
+   "cover": {
+    "full": null,
+    "thumb": "media/identity/table-cover-final/thumbs/cover.jpg",
+    "w": 900,
+    "h": 503
+   },
+   "files": [
+    {
+     "name": "Table-Cover-Final-132x90in.pdf",
+     "path": "media/identity/table-cover-final/Table-Cover-Final-132x90in.pdf",
+     "bytes": 46356956
+    },
+    {
+     "name": "Table-Cover-Preview-Left-Front-Right.jpg",
+     "path": "media/identity/table-cover-final/Table-Cover-Preview-Left-Front-Right.jpg",
+     "bytes": 389946
+    },
+    {
+     "name": "Table-Cover-Market-Mockup.png",
+     "path": "media/identity/table-cover-final/Table-Cover-Market-Mockup.png",
+     "bytes": 2094987
+    }
+   ],
+   "added": 1796330014811
+  },
+  {
+   "id": "table-cover-v1",
+   "name": "Market Table Cover — First Version",
+   "kind": "Table & Display",
+   "cover": {
+    "full": null,
+    "thumb": "media/identity/table-cover-v1/thumbs/cover.jpg",
+    "w": 900,
+    "h": 619
+   },
+   "files": [
+    {
+     "name": "Table-Cover-V1-Flat-Artwork.pdf",
+     "path": "media/identity/table-cover-v1/Table-Cover-V1-Flat-Artwork.pdf",
+     "bytes": 4247239
+    },
+    {
+     "name": "Table-Cover-V1-Preview.png",
+     "path": "media/identity/table-cover-v1/Table-Cover-V1-Preview.png",
+     "bytes": 909520
+    }
+   ],
+   "added": 1796329894811
+  },
+  {
+   "id": "circle-labels-qr",
+   "name": "Circle Labels with QR Code",
+   "kind": "Labels & Stickers",
+   "cover": {
+    "full": null,
+    "thumb": "media/identity/circle-labels-qr/thumbs/cover.jpg",
+    "w": 720,
+    "h": 900,
+    "fromPdf": true
+   },
+   "files": [
+    {
+     "name": "Circle-Labels-with-QR.pdf",
+     "path": "media/identity/circle-labels-qr/Circle-Labels-with-QR.pdf",
+     "bytes": 17289231
+    }
+   ],
+   "added": 1796329954811
   }
  ]
 }
