@@ -838,20 +838,6 @@
    "added": 1796329594811
   },
   {
-   "id": "embroidery-cap",
-   "name": "Cap Embroidery Logo",
-   "kind": "Embroidery",
-   "cover": {
-    "full": "media/identity/embroidery-cap/ranascorner-embroidery-cap.png",
-    "thumb": "media/identity/embroidery-cap/thumbs/ranascorner-embroidery-cap.jpg",
-    "w": 900,
-    "h": 404,
-    "bytes": 268090
-   },
-   "files": [],
-   "added": 1796329534811
-  },
-  {
    "id": "product-labels-circle",
    "name": "Circle Product Labels",
    "kind": "Labels & Stickers",
