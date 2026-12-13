@@ -796,20 +796,6 @@
  ],
  "identity": [
   {
-   "id": "circle-logo",
-   "name": "Circle Logo",
-   "kind": "Logo",
-   "cover": {
-    "full": "media/identity/circle-logo/circle-logo.png",
-    "thumb": "media/identity/circle-logo/thumbs/circle-logo.jpg",
-    "w": 900,
-    "h": 900,
-    "bytes": 1620824
-   },
-   "files": [],
-   "added": 1796329714811
-  },
-  {
    "id": "product-labels-circle",
    "name": "Circle Product Labels",
    "kind": "Labels & Stickers",
