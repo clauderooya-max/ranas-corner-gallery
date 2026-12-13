@@ -824,20 +824,6 @@
    "added": 1796329714811
   },
   {
-   "id": "embroidery-apron",
-   "name": "Apron Embroidery Logo",
-   "kind": "Embroidery",
-   "cover": {
-    "full": "media/identity/embroidery-apron/ranascorner-embroidery-apron.png",
-    "thumb": "media/identity/embroidery-apron/thumbs/ranascorner-embroidery-apron.jpg",
-    "w": 900,
-    "h": 480,
-    "bytes": 323245
-   },
-   "files": [],
-   "added": 1796329594811
-  },
-  {
    "id": "product-labels-circle",
    "name": "Circle Product Labels",
    "kind": "Labels & Stickers",
