@@ -796,20 +796,6 @@
  ],
  "identity": [
   {
-   "id": "main-logo-transparent-high-res",
-   "name": "Normal Logo (High Resolution)",
-   "kind": "Logo",
-   "cover": {
-    "full": "media/identity/main-logo-transparent-high-res/logo-removed-bg-upscayl-2x-high-fidelity-4x.png",
-    "thumb": "media/identity/main-logo-transparent-high-res/thumbs/logo-removed-bg-upscayl-2x-high-fidelity-4x.jpg",
-    "w": 900,
-    "h": 600,
-    "bytes": 11832481
-   },
-   "files": [],
-   "added": 1796329654811
-  },
-  {
    "id": "circle-logo",
    "name": "Circle Logo",
    "kind": "Logo",
