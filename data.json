@@ -907,6 +907,26 @@
     }
    ],
    "added": 1796329954811
+  },
+  {
+   "id": "brand-label",
+   "name": "Brand Label",
+   "kind": "Logo",
+   "cover": {
+    "full": null,
+    "thumb": "media/identity/brand-label/thumbs/cover-mxm52jsb.jpg",
+    "w": 900,
+    "h": 900,
+    "fromPdf": true
+   },
+   "files": [
+    {
+     "name": "RanasCorner_Sticker_Square_PRINT_2in.pdf",
+     "path": "media/identity/brand-label/ranascorner-sticker-square-print-2in-mxm52j22ohj.pdf",
+     "bytes": 1538289
+    }
+   ],
+   "added": 1797184200107
   }
  ]
 }
