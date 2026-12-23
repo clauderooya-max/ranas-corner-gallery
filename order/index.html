@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>رصّي طلبيتك – East Wind</title>
+<style>
+:root{--g:#2f4a2b;--g2:#4e6b3f;--gold:#c9a14a;--cream:#fbf7ec;--ink:#2b2a26;--mut:#6f6959;--red:#a8402f}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+button{font-family:inherit;cursor:pointer;touch-action:manipulation}
+header{padding:18px 16px 6px;text-align:center}h1{margin:0;font-size:24px;color:var(--g)}header p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.wrap{max-width:1000px;margin:0 auto;padding:8px 12px 100px}
+.ctl{position:sticky;top:0;z-index:5;background:var(--cream);padding:6px 0}
+.sum{background:var(--g);color:#fff;border-radius:14px;padding:10px 14px;margin-bottom:10px}
+.sum .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.sum .big{font-size:26px;font-weight:700}.sum .r span{font-size:14px}
+.bar{height:12px;border-radius:8px;background:rgba(255,255,255,.2);overflow:hidden;display:flex;margin:6px 0}.bar i{height:100%;transition:width .25s}
+#status{font-size:14px;font-weight:600}
+.tiles{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 8px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
+.t{flex:1 0 148px;scroll-snap-align:start;background:#fff;border-radius:14px;padding:10px;border:2px solid #ece2ca;display:flex;flex-direction:column;align-items:center;text-align:center}
+.t.on{border-color:var(--c)}.t canvas{width:76px;height:74px}.t b{font-size:15px;line-height:1.25}.t small{color:var(--mut);font-size:12.5px}
+.t .n{font-size:13.5px;font-weight:600;min-height:21px}
+.pm{display:flex;gap:6px;align-items:center;margin-top:auto;padding-top:4px;width:100%;justify-content:center}
+.pm button{width:42px;height:42px;border-radius:50%;border:0;font-size:24px;line-height:1;background:#ece2ca;color:var(--ink)}.pm .p{background:var(--g);color:#fff}
+.pm button:active{transform:scale(.93)}.pm span{min-width:30px;font-weight:700;font-size:18px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tray{background:linear-gradient(#8a6239,#6d4a28);border-radius:18px;padding:12px;box-shadow:0 12px 26px rgba(60,40,15,.28)}
+.in{background:linear-gradient(#e9d6b0,#dcc497);border-radius:10px;box-shadow:inset 0 5px 14px rgba(70,45,15,.4);overflow:auto;max-height:86vh}
+canvas#cv{display:block}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.row button{border:2px solid var(--g2);background:#fff;color:var(--g);border-radius:999px;padding:9px 15px;font-size:14.5px}.row .pri{background:var(--g);color:#fff}
+.card{background:#fff;border-radius:14px;padding:14px;margin-top:14px}h2{margin:0 0 6px;font-size:18px;color:var(--g)}
+textarea{width:100%;min-height:64px;border:2px solid #ece2ca;border-radius:10px;padding:10px;font:inherit;font-size:16px}
+pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:0;background:var(--cream);border-radius:10px;padding:12px}
+.info{font-size:14.5px;color:var(--mut)}
+.send{position:fixed;inset:auto 0 0 0;z-index:9;background:linear-gradient(rgba(251,247,236,0),var(--cream) 32%);padding:20px 12px calc(12px + env(safe-area-inset-bottom));text-align:center}
+.send a{display:block;max-width:560px;margin:auto;background:#1f7a46;color:#fff;text-decoration:none;font-size:19px;font-weight:700;border-radius:999px;padding:13px;box-shadow:0 6px 16px rgba(20,70,40,.35)}
+.send a.off{background:#a9a590;box-shadow:none}.send a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:700px){h1{font-size:20px}header{padding:10px 12px 0}header p{font-size:14px;margin:0}.wrap{padding:4px 8px 96px}
+.sum{padding:7px 12px;margin-bottom:8px}.sum .big{font-size:21px}.bar{height:9px;margin:3px 0}
+.t{flex-basis:128px;padding:7px 5px}.t canvas{width:62px;height:60px}.t b{font-size:14px;white-space:nowrap;letter-spacing:-.2px}.t small{display:none}.t .n{font-size:12.5px;min-height:19px}.pm button{width:40px;height:40px}.tray{padding:7px;margin-top:2px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><h1>رصّي طلبيتك يا رنا</h1><p>كل ضغطة على + بتملى كرتونة فيها 6 برطمانات</p></header>
+<div class="wrap">
+<div class="ctl">
+<div class="sum"><div class="r"><div class="big"><span id="pct" style="font-size:inherit"></span></div><span id="tot"></span></div><div class="bar" id="bar"></div><div id="status" aria-live="polite"></div></div>
+<div class="tiles" id="tiles"></div>
+</div>
+<div>
+<div class="tray"><div class="in" id="in"><canvas id="cv" role="img" aria-label="رصّة الكراتين"></canvas></div></div>
+<div class="row"><button data-p="bal">اقتراح متوازن</button><button data-p="pb">تركيز على الفول السوداني</button><button data-p="zero">فضّي الرصّة</button></div>
+<div class="card info">البرطمان 16 أونصة (رطل). أقل طلب 315 رطل، يعني 53 كرتونة أو 318 برطمان من أي أصناف. الأسعار من قايمة East Wind ولسه بنأكدها معاهم، وسعر الكرانشي محسوب زي الناعم. الشحن مش محسوب، وكان تقديره من 300$ لـ 375$.</div>
+</div></div>
+<div class="send"><a id="wa" target="_blank" rel="noopener">إرسال تقرير المنتجات</a></div>
+<script>
+const P=[
+{id:'pbs',n:'فول سوداني ناعم',s:'ناعم',c:'#e3a23a',t:'#3a2600',price:24},
+{id:'pbc',n:'فول سوداني كرانشي',s:'كرانشي',c:'#bf5a2b',t:'#fff',price:24},
+{id:'pbo',n:'فول سوداني أورجانيك',s:'أورجانيك',c:'#6f9a3f',t:'#fff',price:32},
+{id:'alm',n:'زبدة لوز',s:'لوز',c:'#6a3f26',t:'#fff',price:41.5},
+{id:'cas',n:'زبدة كاجو',s:'كاجو',c:'#f3dc92',t:'#3a2600',price:41.5},
+{id:'tah',n:'طحينة أورجانيك',s:'طحينة',c:'#3f8587',t:'#fff',price:37}];
+const PHONE='201093115581'; // رقم واتساب المستلم بالكود الدولي من غير +
+const MIN=53,$=i=>document.getElementById(i),cv=$('cv'),X=cv.getContext('2d');
+let q={},anim=[],prev=[],W=0,D=0,cols=18,raf=0;P.forEach(p=>q[p.id]=0);
+try{const s=JSON.parse(localStorage.getItem('rana_ew')||'null');if(s){P.forEach(p=>q[p.id]=+s.q[p.id]||0);}}catch(e){}
+const mix=(h,k)=>{const v=[1,3,5].map(i=>parseInt(h.substr(i,2),16)).map(x=>Math.round(k>0?x+(255-x)*k:x*(1+k)));return`rgb(${v})`};
+const FT='"Segoe UI",Tahoma,Arial',kr=n=>n===1?'كرتونة واحدة':n===2?'كرتونتين':n>2&&n<11?n+' كراتين':n+' كرتونة',jr=n=>n+(n>2&&n<11?' برطمانات':' برطمان');
+function lid(x,cx,cy,r,p){const e=(R,f,dy)=>{x.fillStyle=f;x.beginPath();x.ellipse(cx,cy+(dy||0),r*R,r*R*.9,0,0,7);x.fill()};
+ e(1.04,'rgba(40,22,5,.45)',r*.3);e(1,mix(p.c,-.5),r*.2);e(1,mix(p.c,-.15));
+ const l=x.createRadialGradient(cx-r*.35,cy-r*.4,r*.05,cx,cy,r);l.addColorStop(0,mix(p.c,.6));l.addColorStop(.55,p.c);l.addColorStop(1,mix(p.c,-.12));e(.86,l);
+ x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=Math.max(.5,r*.08);x.beginPath();x.ellipse(cx,cy,r*.92,r*.83,0,3.4,5.2);x.stroke()}
+function box(x,o,y,s,p){ // open carton seen from above, 3x2 jars inside, name on the front
+ const w=s*.92,l=o+(s-w)/2,t=y+s*.04,h=s*.6,f=s*.27,b=t+h,m=s*.035,R=(a,c,d,e,q)=>{x.fillStyle=q;x.beginPath();x.roundRect?x.roundRect(a,c,d,e,s*.02):x.rect(a,c,d,e);x.fill()};
+ x.save();if(!p)x.globalAlpha=.5;
+ R(l+s*.03,t+s*.06,w,h+f,'rgba(60,38,10,.35)');
+ R(l,t,w,h+s*.02,'#d3a469');
+ let g=x.createLinearGradient(0,t,0,b);g.addColorStop(0,'#5f3f1f');g.addColorStop(.35,'#8a6235');g.addColorStop(1,'#a87b46');R(l+m,t+m,w-2*m,h-m,g);
+ if(p){const iw=w-2*m,r=iw/6*.93;for(let j=0;j<2;j++)for(let i=0;i<3;i++)lid(x,l+m+iw*(i+.5)/3,t+m+(h-m)*(j?.71:.27),r,p)}
+ g=x.createLinearGradient(0,b,0,b+f);g.addColorStop(0,'#dcae74');g.addColorStop(1,'#b98748');R(l,b,w,f,g);
+ x.fillStyle='rgba(255,240,210,.7)';x.fillRect(l,b,w,Math.max(1,s*.014));
+ if(p){R(l+s*.035,b+s*.04,w-s*.07,f-s*.075,p.c);let z=s*.2;x.font=`700 ${z}px ${FT}`;const q=x.measureText(p.s).width,mx=w-s*.12;if(q>mx){z*=mx/q;x.font=`700 ${z}px ${FT}`}x.fillStyle=p.t;x.textAlign='center';x.textBaseline='middle';x.fillText(p.s,l+w/2,b+f/2+z*.05)}
+ x.restore()}
+let SP={};
+function layout(){W=$('in').clientWidth;cols=W<620?7:14;const pad=8;D=(W-pad*2)/cols;const dpr=Math.min(2,devicePixelRatio||1),rows=Math.ceil(Math.max(MIN,sum())/cols),H=Math.ceil(rows*D*.98+pad*2);
+ cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';X.setTransform(dpr,0,0,dpr,0,0);SP={};
+ [null,...P].forEach(p=>{const c=document.createElement('canvas');c.width=c.height=Math.ceil(D*dpr);const x=c.getContext('2d');x.scale(dpr,dpr);box(x,0,0,D,p);SP[p?p.id:'_']=c})}
+const sum=()=>P.reduce((a,p)=>a+q[p.id],0),flat=()=>P.flatMap(p=>Array(q[p.id]).fill(p));
+function draw(now){const f=flat(),n=Math.max(MIN,f.length);X.clearRect(0,0,W,cv.height);let busy=false;
+ for(let i=0;i<n;i++){const x=W-8-(i%cols+1)*D,y=8+Math.floor(i/cols)*D*.98,p=f[i];let k=1,dy=0;
+  if(anim[i]!=null){const t=(now-anim[i])/340;if(t<1){busy=true;X.drawImage(SP._,x,y,D,D);if(t<0)continue;const u=1-t;dy=-D*.45*u*u;k=1+.18*u}else anim[i]=null}
+  X.drawImage(SP[p?p.id:'_'],x-D*(k-1)/2,y-D*(k-1)/2+dy,D*k,D*k)}
+ raf=busy?requestAnimationFrame(draw):0}
+const kick=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+P.forEach(p=>{const d=document.createElement('div');d.className='t';d.id='t_'+p.id;d.style.setProperty('--c',p.c);
+ d.innerHTML=`<canvas width="152" height="148"></canvas><b>${p.n}</b><small dir="ltr">$${p.price} / 6 jars</small><div class="n"></div><div class="pm"><button class="p" aria-label="زودي ${p.n}">+</button><span></span><button class="m" aria-label="قللي ${p.n}">−</button></div>`;
+ $('tiles').append(d);box(d.querySelector('canvas').getContext('2d'),2,2,146,p);
+ [['.p',1],['.m',-1]].forEach(([s,v])=>{const b=d.querySelector(s);let h,r;const stop=()=>{clearTimeout(h);clearInterval(r)};
+  b.onclick=()=>add(p.id,v);b.onpointerdown=()=>{stop();h=setTimeout(()=>r=setInterval(()=>add(p.id,v),130),450)};b.onpointerup=b.onpointerleave=b.onpointercancel=stop;b.oncontextmenu=e=>e.preventDefault()})});
+function add(id,v){if(q[id]+v<0)return;q[id]+=v;let at=0;for(const p of P){at+=q[p.id];if(p.id===id)break}
+ anim=[];if(v>0){const n=performance.now();anim[at-1]=n}upd()}
+function upd(){const c=sum(),pc=Math.round(c/MIN*100);let cost=0,base=Math.max(MIN,c);layout();kick();
+ $('bar').innerHTML=P.map(p=>`<i style="width:${q[p.id]/base*100}%;background:${p.c}"></i>`).join('');
+ let t='تقرير منتجات East Wind – اختيار رنا\n\n',no=[];
+ P.forEach(p=>{const n=q[p.id],d=$('t_'+p.id);cost+=n*p.price;d.classList.toggle('on',n>0);d.querySelector('.pm span').textContent=n;const s=c?Math.round(n/c*100):0;d.querySelector('.n').textContent=n?`${jr(n*6)} · ${s}%`:'';if(n)t+=`• ${p.n}\n  ${kr(n)} = ${jr(n*6)} (${n*6} رطل)\n  ${s}% من الطلبية\n  ${n} × $${p.price} = $${(n*p.price).toFixed(2)}\n\n`;else no.push(p.n)});
+ $('pct').textContent=`اتملى ${pc}%`;$('tot').textContent=`${c} من ${MIN} كرتونة · $${cost.toLocaleString('en-US')}`;
+ $('status').textContent=c<MIN?`${jr(c*6)} لحد دلوقتي، وفاضل ${kr(MIN-c)} للحد الأدنى`:c===MIN?'تمام، الرصّة كملت ووصلنا للحد الأدنى':`وصلنا للحد الأدنى وزيادة ${kr(c-MIN)}`;
+ if(!c)t+='لسه مفيش أصناف\n';t+=`الإجمالي: ${kr(c)} = ${jr(c*6)} = ${c*6} رطل\nتكلفة المنتجات: $${cost.toFixed(2)} من غير الشحن\n`+(c<MIN?`ناقص ${kr(MIN-c)} للحد الأدنى`:'الحد الأدنى متحقق');
+ if(c&&no.length)t+='\nأصناف مش مختارة: '+no.join('، ');$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);$('wa').classList.toggle('off',!c);$('wa').setAttribute('aria-disabled',!c);
+ try{localStorage.setItem('rana_ew',JSON.stringify({q}))}catch(e){}}
+const PR={bal:[15,10,0,10,10,8],pb:[20,15,0,6,6,6],zero:[0,0,0,0,0,0]};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{P.forEach((p,i)=>q[p.id]=PR[b.dataset.p][i]);const n=performance.now();anim=flat().map((_,i)=>n+i*14);upd()});
+
+$('wa').onclick=e=>{if(!sum()){e.preventDefault();$('status').textContent='اختاري صنف واحد على الأقل قبل الإرسال'}};
+let lw=0;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;upd()}});upd();
+</script></body></html>
