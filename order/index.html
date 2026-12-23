@@ -11,7 +11,7 @@ header{padding:18px 16px 6px;text-align:center}h1{margin:0;font-size:24px;color:
 .sum{background:var(--g);color:#fff;border-radius:14px;padding:10px 14px;margin-bottom:10px}
 .sum .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.sum .big{font-size:26px;font-weight:700}.sum .r span{font-size:14px}
 .bar{height:12px;border-radius:8px;background:rgba(255,255,255,.2);overflow:hidden;display:flex;margin:6px 0}.bar i{height:100%;transition:width .25s}
-#status{font-size:14px;font-weight:600}
+.ask{font-size:15px;font-weight:600;margin-bottom:2px}#status{font-size:14px;font-weight:600}
 .tiles{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 8px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .t{flex:1 0 148px;scroll-snap-align:start;background:#fff;border-radius:14px;padding:10px;border:2px solid #ece2ca;display:flex;flex-direction:column;align-items:center;text-align:center}
 .t.on{border-color:var(--c)}.t canvas{width:76px;height:74px}.t b{font-size:15px;line-height:1.25}.t small{color:var(--mut);font-size:12.5px}
@@ -36,16 +36,16 @@ pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:0;background:var(--c
 .t{flex-basis:128px;padding:7px 5px}.t canvas{width:62px;height:60px}.t b{font-size:14px;white-space:nowrap;letter-spacing:-.2px}.t small{display:none}.t .n{font-size:12.5px;min-height:19px}.pm button{width:40px;height:40px}.tray{padding:7px;margin-top:2px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header><h1>رصّي طلبيتك يا رنا</h1><p>كل ضغطة على + بتملى كرتونة فيها 6 برطمانات</p></header>
+<header><h1>رصّي طلبيتك يا رنا</h1><p>أقل طلب: 53 كرتونة (315 رطل)، والكرتونة فيها 6 برطمانات</p></header>
 <div class="wrap">
 <div class="ctl">
-<div class="sum"><div class="r"><div class="big"><span id="pct" style="font-size:inherit"></span></div><span id="tot"></span></div><div class="bar" id="bar"></div><div id="status" aria-live="polite"></div></div>
+<div class="sum"><div class="ask">املي 53 كرتونة من اختياراتك عشان تطلبي الأوردر المناسب</div><div class="r"><div class="big"><span id="pct" style="font-size:inherit"></span></div><span id="tot"></span></div><div class="bar" id="bar"></div><div id="status" aria-live="polite"></div></div>
 <div class="tiles" id="tiles"></div>
 </div>
 <div>
 <div class="tray"><div class="in" id="in"><canvas id="cv" role="img" aria-label="رصّة الكراتين"></canvas></div></div>
 <div class="row"><button data-p="bal">اقتراح متوازن</button><button data-p="pb">تركيز على الفول السوداني</button><button data-p="zero">فضّي الرصّة</button></div>
-<div class="card info">البرطمان 16 أونصة (رطل). أقل طلب 315 رطل، يعني 53 كرتونة أو 318 برطمان من أي أصناف. الأسعار من قايمة East Wind ولسه بنأكدها معاهم، وسعر الكرانشي محسوب زي الناعم. الشحن مش محسوب، وكان تقديره من 300$ لـ 375$.</div>
+<div class="card info">الأسعار من قايمة East Wind ولسه بنأكدها معاهم، وسعر الكرانشي محسوب زي الناعم. الشحن مش محسوب، وكان تقديره من 300$ لـ 375$.</div>
 </div></div>
 <div class="send"><a id="wa" target="_blank" rel="noopener">إرسال تقرير المنتجات</a></div>
 <script>
@@ -99,8 +99,8 @@ function upd(){const c=sum(),pc=Math.round(c/MIN*100);let cost=0,base=Math.max(M
  $('bar').innerHTML=P.map(p=>`<i style="width:${q[p.id]/base*100}%;background:${p.c}"></i>`).join('');
  let t='تقرير منتجات East Wind – اختيار رنا\n\n',no=[];
  P.forEach(p=>{const n=q[p.id],d=$('t_'+p.id);cost+=n*p.price;d.classList.toggle('on',n>0);d.querySelector('.pm span').textContent=n;const s=c?Math.round(n/c*100):0;d.querySelector('.n').textContent=n?`${jr(n*6)} · ${s}%`:'';if(n)t+=`• ${p.n}\n  ${kr(n)} = ${jr(n*6)} (${n*6} رطل)\n  ${s}% من الطلبية\n  ${n} × $${p.price} = $${(n*p.price).toFixed(2)}\n\n`;else no.push(p.n)});
- $('pct').textContent=`اتملى ${pc}%`;$('tot').textContent=`${c} من ${MIN} كرتونة · $${cost.toLocaleString('en-US')}`;
- $('status').textContent=c<MIN?`${jr(c*6)} لحد دلوقتي، وفاضل ${kr(MIN-c)} للحد الأدنى`:c===MIN?'تمام، الرصّة كملت ووصلنا للحد الأدنى':`وصلنا للحد الأدنى وزيادة ${kr(c-MIN)}`;
+ $('pct').textContent=`${c} من ${MIN} كرتونة`;$('tot').textContent=`${pc}% · $${cost.toLocaleString('en-US')}`;
+ $('status').textContent=c<MIN?c?`اخترتي ${jr(c*6)}، وفاضل ${kr(MIN-c)}`:`فاضل ${kr(MIN)}`:c===MIN?'تمام، الأوردر كمل وجاهز يتبعت':`الأوردر كمل وزيادة ${kr(c-MIN)}`;
  if(!c)t+='لسه مفيش أصناف\n';t+=`الإجمالي: ${kr(c)} = ${jr(c*6)} = ${c*6} رطل\nتكلفة المنتجات: $${cost.toFixed(2)} من غير الشحن\n`+(c<MIN?`ناقص ${kr(MIN-c)} للحد الأدنى`:'الحد الأدنى متحقق');
  if(c&&no.length)t+='\nأصناف مش مختارة: '+no.join('، ');$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);$('wa').classList.toggle('off',!c);$('wa').setAttribute('aria-disabled',!c);
  try{localStorage.setItem('rana_ew',JSON.stringify({q}))}catch(e){}}
