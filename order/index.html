@@ -7,7 +7,10 @@
 button{font-family:inherit;cursor:pointer;touch-action:manipulation}
 header{padding:18px 16px 6px;text-align:center}h1{margin:0;font-size:24px;color:var(--g)}header p{margin:4px 0 0;color:var(--mut);font-size:15px}
 .wrap{max-width:1000px;margin:0 auto;padding:8px 12px 100px}
-.ctl{position:sticky;top:0;z-index:5;background:var(--cream);padding:6px 0}
+.ctl{display:contents}.tiles{position:sticky;top:0;z-index:5;background:var(--cream)}
+.mix{background:#fff;border-radius:14px;padding:8px 12px;margin-bottom:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:3px 14px;font-size:14px}.mix h2{grid-column:1/-1;font-size:14.5px;margin:0}.mix:empty{display:none}
+.mix div{display:flex;align-items:center;gap:6px;white-space:nowrap}.mix i{width:11px;height:11px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.18)}.mix b{margin-inline-start:3px}
+.note{margin:6px 2px 8px;font-size:14px;color:var(--mut)}
 .sum{background:var(--g);color:#fff;border-radius:14px;padding:10px 14px;margin-bottom:10px}
 .sum .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.sum .big{font-size:26px;font-weight:700}.sum .r span{font-size:14px}
 .bar{height:12px;border-radius:8px;background:rgba(255,255,255,.2);overflow:hidden;display:flex;margin:6px 0}.bar i{height:100%;transition:width .25s}
@@ -32,18 +35,18 @@ pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:0;background:var(--c
 .send a{display:block;max-width:560px;margin:auto;background:#1f7a46;color:#fff;text-decoration:none;font-size:19px;font-weight:700;border-radius:999px;padding:13px;box-shadow:0 6px 16px rgba(20,70,40,.35)}
 .send a.off{background:#a9a590;box-shadow:none}.send a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(max-width:700px){h1{font-size:20px}header{padding:10px 12px 0}header p{font-size:14px;margin:0}.wrap{padding:4px 8px 96px}
-.sum{padding:7px 12px;margin-bottom:8px}.ask{font-size:14px}.sum .big{font-size:21px}.bar{height:9px;margin:3px 0}
+.sum{padding:7px 12px;margin-bottom:8px}.ask{font-size:14px}.mix{font-size:12.8px;padding:8px 10px;column-gap:8px}.mix div{gap:5px}.sum .big{font-size:21px}.bar{height:9px;margin:3px 0}
 .t{flex-basis:128px;padding:7px 5px}.t canvas{width:62px;height:60px}.t b{font-size:14px;white-space:nowrap;letter-spacing:-.2px}.t small{display:none}.t .n{font-size:12.5px;min-height:19px}.pm button{width:40px;height:40px}.tray{padding:7px;margin-top:2px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header><h1>رصّي طلبيتك يا رنا</h1><p>أقل طلب: 53 كرتونة (315 رطل)، والكرتونة فيها 6 برطمانات</p></header>
+<header><h1>رصّي طلبيتك يا رنا</h1><p>أقل طلب: 53 كرتونة (315 رطل)، من أي أصناف</p></header>
 <div class="wrap">
 <div class="ctl">
-<div class="sum"><div class="ask">املي 53 كرتونة من اختياراتك عشان الأوردر يكمل</div><div class="r"><div class="big"><span id="pct" style="font-size:inherit"></span></div><span id="tot"></span></div><div class="bar" id="bar"></div><div id="status" aria-live="polite"></div></div>
+<div class="sum"><div class="ask">املي 53 كرتونة من اختياراتك عشان الأوردر يكمل</div><div class="r"><div class="big"><span id="pct" style="font-size:inherit"></span></div><span id="tot"></span></div><div class="bar" id="bar"></div><div id="status" aria-live="polite"></div></div><div class="mix" id="mix"></div>
 <div class="tiles" id="tiles"></div>
 </div>
 <div>
-<div class="tray"><div class="in" id="in"><canvas id="cv" role="img" aria-label="رصّة الكراتين"></canvas></div></div>
+<p class="note">كل مربع هنا كرتونة، وكل كرتونة فيها 6 برطمانات زي ما الشركة بتعبّيها. الـ 53 كرتونة = 318 رطل، وده بيغطي الحد الأدنى 315 رطل.</p><div class="tray"><div class="in" id="in"><canvas id="cv" role="img" aria-label="رصّة الكراتين"></canvas></div></div>
 <div class="row"><button data-p="bal">اقتراح متوازن</button><button data-p="pb">تركيز على الفول السوداني</button><button data-p="zero">فضّي الرصّة</button></div>
 <div class="card info">الأسعار من قايمة East Wind ولسه بنأكدها معاهم، وسعر الكرانشي محسوب زي الناعم. الشحن مش محسوب، وكان تقديره من 300$ لـ 375$.</div>
 </div></div>
@@ -78,7 +81,7 @@ function box(x,o,y,s,p){ // open carton seen from above, 3x2 jars inside, name o
  if(p){R(l+s*.035,b+s*.04,w-s*.07,f-s*.075,p.c);let z=s*.2;x.font=`700 ${z}px ${FT}`;const q=x.measureText(p.s).width,mx=w-s*.12;if(q>mx){z*=mx/q;x.font=`700 ${z}px ${FT}`}x.fillStyle=p.t;x.textAlign='center';x.textBaseline='middle';x.fillText(p.s,l+w/2,b+f/2+z*.05)}
  x.restore()}
 let SP={};
-function layout(){W=$('in').clientWidth;cols=W<620?7:14;const pad=8;D=(W-pad*2)/cols;const dpr=Math.min(2,devicePixelRatio||1),rows=Math.ceil(Math.max(MIN,sum())/cols),H=Math.ceil(rows*D*.98+pad*2);
+function layout(){W=Math.max(240,$('in').clientWidth);cols=W<620?7:14;const pad=8;D=(W-pad*2)/cols;const dpr=Math.min(2,devicePixelRatio||1),rows=Math.ceil(Math.max(MIN,sum())/cols),H=Math.ceil(rows*D*.98+pad*2);
  cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';X.setTransform(dpr,0,0,dpr,0,0);SP={};
  [null,...P].forEach(p=>{const c=document.createElement('canvas');c.width=c.height=Math.ceil(D*dpr);const x=c.getContext('2d');x.scale(dpr,dpr);box(x,0,0,D,p);SP[p?p.id:'_']=c})}
 const sum=()=>P.reduce((a,p)=>a+q[p.id],0),flat=()=>P.flatMap(p=>Array(q[p.id]).fill(p));
@@ -99,7 +102,7 @@ function upd(){const c=sum(),pc=Math.round(c/MIN*100);let cost=0,base=Math.max(M
  $('bar').innerHTML=P.map(p=>`<i style="width:${q[p.id]/base*100}%;background:${p.c}"></i>`).join('');
  let t='تقرير منتجات East Wind – اختيار رنا\n\n',no=[];
  P.forEach(p=>{const n=q[p.id],d=$('t_'+p.id);cost+=n*p.price;d.classList.toggle('on',n>0);d.querySelector('.pm span').textContent=n;const s=c?Math.round(n/c*100):0;d.querySelector('.n').textContent=n?`${jr(n*6)} · ${s}%`:'';if(n)t+=`• ${p.n}\n  ${kr(n)} = ${jr(n*6)} (${n*6} رطل)\n  ${s}% من الطلبية\n  ${n} × $${p.price} = $${(n*p.price).toFixed(2)}\n\n`;else no.push(p.n)});
- $('pct').textContent=`${c} من ${MIN} كرتونة`;$('tot').textContent=`${pc}% · $${cost.toLocaleString('en-US')}`;
+ $('mix').innerHTML=c?'<h2>توزيع اختياراتك</h2>'+P.filter(p=>q[p.id]).map(p=>`<div><i style="background:${p.c}"></i>${p.n}<b>${Math.round(q[p.id]/c*100)}%</b></div>`).join(''):'';$('pct').textContent=`${c} من ${MIN} كرتونة`;$('tot').textContent=`${pc}% · $${cost.toLocaleString('en-US')}`;
  $('status').textContent=c<MIN?c?`اخترتي ${jr(c*6)}، وفاضل ${kr(MIN-c)}`:`فاضل ${kr(MIN)}`:c===MIN?'تمام، الأوردر كمل وجاهز يتبعت':`الأوردر كمل وزيادة ${kr(c-MIN)}`;
  if(!c)t+='لسه مفيش أصناف\n';t+=`الإجمالي: ${kr(c)} = ${jr(c*6)} = ${c*6} رطل\nتكلفة المنتجات: $${cost.toFixed(2)} من غير الشحن\n`+(c<MIN?`ناقص ${kr(MIN-c)} للحد الأدنى`:'الحد الأدنى متحقق');
  if(c&&no.length)t+='\nأصناف مش مختارة: '+no.join('، ');$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);$('wa').classList.toggle('off',!c);$('wa').setAttribute('aria-disabled',!c);
