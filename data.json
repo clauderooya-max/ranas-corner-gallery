@@ -932,6 +932,33 @@
     }
    ],
    "added": 1797184200107
+  },
+  {
+   "id": "logo",
+   "name": "Logo",
+   "kind": "Logo",
+   "cover": {
+    "full": null,
+    "thumb": "media/identity/logo/thumbs/circle-logo-my4p8utbhjv.jpg",
+    "w": 900,
+    "h": 900,
+    "fromImage": "media/identity/logo/circle-logo-my4p8utbhjv.png"
+   },
+   "files": [
+    {
+     "name": "Circle Logo.png",
+     "path": "media/identity/logo/circle-logo-my4p8utbhjv.png",
+     "bytes": 1620824,
+     "thumb": "media/identity/logo/thumbs/circle-logo-my4p8utbhjv.jpg"
+    },
+    {
+     "name": "Logo Removed BG.png",
+     "path": "media/identity/logo/logo-removed-bg-my4p8uvjb2u.png",
+     "bytes": 1738654,
+     "thumb": "media/identity/logo/thumbs/logo-removed-bg-my4p8uvjb2u.jpg"
+    }
+   ],
+   "added": 1798306477976
   }
  ]
 }
